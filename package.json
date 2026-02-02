@@ -1,0 +1,47 @@
+{
+  "name": "websocat-mcp",
+  "version": "1.0.0",
+  "description": "An MCP (Model Context Protocol) server for WebSocket operations",
+  "main": "build/index.js",
+  "module": "build/index.js",
+  "type": "module",
+  "bin": {
+    "websocat-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && bun add-shebang.js && chmod +x build/index.js",
+    "prepublishOnly": "bun run build"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "websocket",
+    "websockets",
+    "mcp-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shivam-jainn/websocat-mcp.git"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^25.2.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "zod": "3"
+  }
+}
